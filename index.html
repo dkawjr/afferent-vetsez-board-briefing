@@ -219,8 +219,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 #decision .body{padding-top:0;gap:0;justify-content:space-between}
 #decision .decision-grid{flex:1;display:flex;flex-direction:column;justify-content:center;gap:54px;width:100%;padding-bottom:38px}
 #decision .decision-grid h1{font:normal 65px/1.05 Georgia,serif;color:var(--green);margin:0}
-#decision .decision-grid .closing-asks{width:100%;margin:0;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:center;background:#e5ece3;border-radius:6px;padding:30px 22px}
-#decision .decision-grid .closing-asks p,#decision .decision-grid .closing-asks p+p{font:normal 33px/1.18 Georgia,serif;margin:0;text-align:center;text-wrap:balance}
+#decision .decision-grid .closing-asks{width:100%;margin:0;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;align-items:stretch}
+#decision .decision-grid .closing-asks p,#decision .decision-grid .closing-asks p+p{display:flex;flex-direction:column;justify-content:center;min-height:138px;background:#e5ece3;border-radius:6px;padding:15px 12px;font:normal 33px/1.18 Georgia,serif;margin:0;text-align:center;text-wrap:balance}
 #decision .decision-grid h2{margin:0;color:var(--muted);font:normal 29px/1.25 Georgia,serif}
 @media(prefers-reduced-motion:reduce){#sentinel-title .sent-lock h1,#sentinel-title .sent-part{transition:none!important;animation:none!important}}
 @media print{#sentinel-title .sent-lock h1{transform:translateY(-48px)}#sentinel-title .sent-part{animation:none!important}}
@@ -232,8 +232,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
  #sentinel-title .sent-lock{min-height:270px}#sentinel-title .sent-lock>.frag{inset:52% 0 auto}#sentinel-title .sent-lock .expansion{font-size:18px;line-height:1.5}
  #publish header{min-height:72px;padding-right:75px}#publish .journal-mark{width:59px;height:71px}
  #forterra .eagle-funding{font-size:16px}#decision .decision-grid{padding:22px 0;gap:30px}
- #decision .decision-grid h1{font-size:34px!important}#decision .decision-grid .closing-asks{grid-template-columns:repeat(2,minmax(0,1fr));padding:22px 8px;gap:25px 8px}
- #decision .decision-grid .closing-asks p,#decision .decision-grid .closing-asks p+p{font-size:21px!important}
+ #decision .decision-grid h1{font-size:34px!important}#decision .decision-grid .closing-asks{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:1fr;gap:12px}
+ #decision .decision-grid .closing-asks p,#decision .decision-grid .closing-asks p+p{font-size:21px!important;min-height:100px;padding:12px 8px}
  #decision .decision-grid h2{font-size:21px;margin:0}
 }
 @media screen and (max-width:620px) and (orientation:portrait){.decision-grid .closing-asks p span{display:inline}}
